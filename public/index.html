@@ -19,7 +19,7 @@
             text-align: center;
         } 
         input[type="text"]{ 
-            font-size: 75px;
+            font-size: 50px;
             box-sizing: border-box;
             color: red;
         } 
@@ -66,7 +66,7 @@
             const message=messaggeinput.value;
             console.log(message);
             socket.emit('user-message', message);
-            messageinput.value="";
+            messaggeinput.value="";
         });
     </script>
 </body>
