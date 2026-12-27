@@ -9,12 +9,12 @@
             max-width: 100vw;
             max-height: 100vh;
             box-sizing: border-box;
-            Padding: auto;
         }
         h2{ 
             color: white;
             background: blue;
             width: 100%;
+            padding: auto;
         } 
         input[type="text"]{ 
             height: 50px;
@@ -28,12 +28,10 @@
             opacity; 1;
         } 
 #messages{
-        background: url(
-        "https://unsplash.com/photos/soft-pink-bokeh-lights-against-gray-background-NkQD-RHhbvY")
-        center / cover no-repeat;
+        background: gray;
         font-size: 17px;
         width: 100%;
-        min-height: 80%;
+        height: 80%;
         border: 1px solid blue;
         overflow: auto;
     }
@@ -43,7 +41,7 @@
 <body>
     <h2>let's chat altogather</h2>
     <div id="messages"></div>
-   <input type="text" id="message" placeholder="Enter messagges&nbsp;&nbsp";/>
+   <input type="text" id="message" placeholder="Enter messagges&nbsp;&nbsp&nbsp;"/>
     <button id="sendBtn">Send</button> 
    <script src="/socket.io/socket.io.js"></script>
     <script>
