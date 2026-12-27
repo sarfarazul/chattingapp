@@ -6,11 +6,14 @@
     <title>CHAT APP</title>
     <style>
         body{
+            max-width: 100vw;
+            max-height: 100vh;
             box-sizing: border-box;
         }
         h2{ 
             color: white;
             background: blue;
+            width: 100%;
         } 
         input[type="text"]{ 
             height: 50px;
@@ -18,15 +21,16 @@
             box-sizing: border-box;
         } 
         input::placeholder{ 
-            colour: red;
+            colour: #888;
             font-size: 20px;
+            opacity; 1;
         } 
 #messages{
         background: url("https://unsplash.com/photos/white-brick-wall-4Zaq5xY5M_c ")
         center / cover no-repeat;
         font-size: 17px;
         width: 500px;
-        height: 200%;
+        height: 200px;
         border: 1px solid blue;
         overflow: auto;
     }
